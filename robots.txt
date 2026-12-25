@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://3qid.github.io/sitemap.xml
